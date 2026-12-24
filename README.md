@@ -1,4 +1,4 @@
-# Avian Eco-Evolutionary Physiology Lab
+# Avian Evolutionary Ecophysiology Lab
 
 Website of Bin-Yan Hsu's lab, Department of Life Science, Tunghai University (Taichung, Taiwan).
 It replaces the old Weebly site at binyannhsu.weebly.com.
