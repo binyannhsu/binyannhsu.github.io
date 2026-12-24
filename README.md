@@ -16,14 +16,20 @@ The site is plain HTML and CSS with no build step, so it can be hosted on GitHub
 | `profile.html` | PI CV: positions, education, grants, peer review |
 
 Shared styles are in `assets/css/style.css`, the menu and publication search in `assets/js/main.js`.
+The typeface is Archivo (SIL Open Font License), served from `assets/fonts/` so the site does not depend on Google Fonts.
+
+## Design
+
+Swiss / national-park-brochure style: a dark title band, one full-width photo, thick black rules, one typeface, square corners and no shadows.
+The two colours come from the great tit in the lab logo. All colours, type sizes and spacing are variables at the top of `style.css`; change them there.
 
 ## Common edits
 
-- **Add a news item:** in `index.html`, copy a `<li>` inside `<ul class="timeline">` and put it at the top. Add `class="highlight"` for an amber dot.
-- **Add a paper:** in `publications.html`, copy a `<li class="pub">` block into the right year (add a new `<h2 class="pub-year">` + `<ol class="pubs">` for a new year). Wrap your own name in `<b>…</b>`.
-- **Add a person:** in `people.html`, copy a `<div class="person">` block. To use a photo instead of the initial, put it in `assets/img/people/` and write `<span class="avatar" style="background-image:url('assets/img/people/name.jpg')"></span>`.
+- **Add a news item:** in `index.html`, copy a `<li>` inside `<ul class="timeline">` and put it at the top. Add `class="highlight"` to show it in bold.
+- **Add a paper:** in `publications.html`, copy a `<li class="pub">` block into the right year (for a new year, copy a whole `<section class="pub-group ruled split">` block). Wrap your own name in `<b>…</b>`.
+- **Add a person:** in `people.html`, copy a `<div class="person">` block. To add a photo, put it in `assets/img/people/` and write `<span class="avatar" style="background-image:url('assets/img/people/name.jpg')"></span>`.
 - **Photos:** all images from the old Weebly site are in `assets/img/photos/` (page banners and captioned photos) and `assets/img/logos/` (institution, funder and conference logos). The lab logo is `assets/img/logo.png`. Files such as PDFs live in `assets/files/`.
-- **Swap a banner:** replace the file in `assets/img/photos/` with one of the same name, or change the `background-image:url(...)` in the page.
+- **Swap a banner:** replace the file in `assets/img/photos/` with one of the same name, or change the `<img src=...>` inside `<figure class="photo">`. `--focus` sets which part of the photo stays visible when it is cropped (left-right, then top-bottom).
 - **Header and footer** are repeated in each page; change all five files when you edit them.
 
 ## Publishing with GitHub Pages

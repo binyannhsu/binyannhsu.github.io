@@ -15,9 +15,7 @@
   <meta property="og:site_name" content="Bin-Yan Hsu Lab">
   <meta name="author" content="Bin-Yan Hsu">
   <link rel="canonical" href="https://binyannhsu.github.io/research.html">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+  <link rel="preload" href="assets/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -25,7 +23,7 @@
   <header class="site-header">
     <div class="container">
       <a class="brand" href="index.html">
-        <img src="assets/img/logo.png" alt="" width="40" height="40">
+        <img src="assets/img/logo.png" alt="" width="60" height="60">
         <span class="brand-text"><strong>Avian Eco-Evo Physiology Lab</strong><span>Bin-Yan Hsu · Tunghai University</span></span>
       </a>
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
@@ -44,86 +42,95 @@
   </header>
 
   <main id="main">
-    <section class="page-hero">
+    <section class="band-dark">
       <div class="container">
-        <span class="eyebrow">Research</span>
         <h1>How hormones shape birds' lives</h1>
-        <p>We combine field and captive experiments, statistical modelling and phylogenetic comparative methods to understand how hormones mediate plasticity, development and life-history variation.</p>
+        <div class="intro">
+          <p>We combine field and captive experiments, statistical modelling and phylogenetic comparative methods to understand how hormones mediate plasticity, development and life-history variation.</p>
+        </div>
       </div>
     </section>
+    <figure class="photo" style="--focus:4% 60%">
+      <img src="assets/img/photos/banner-research.jpg" alt="Pine forest with a nest box" width="1794" height="1054" fetchpriority="high">
+    </figure>
 
     <section class="section">
       <div class="container">
-        <article class="research-item" id="migration">
-          <div class="big-num">01</div>
-          <div>
+        <article class="research-item ruled split" id="migration">
+          <div class="stay">
+            <div class="big-num">1</div>
             <h2>Thyroid hormones and plastic migration strategies</h2>
+            <ul class="pills"><li>Asian house martin</li><li>Partial migration</li><li>Genomics</li><li>Thyroid hormones</li></ul>
+          </div>
+          <div class="text">
             <p>Thyroid hormones have been linked to bird migration since the 1980s, yet how they shape migratory decisions within a species remains unclear. We study two alpine-breeding colonies of the Asian house martin (<i>Delichon dasypus</i>) in Taiwan, a species we consider partially migratory: some individuals migrate while others stay.</p>
             <p>We aim to identify the genomic and hormonal mechanisms behind plastic migration, compare fitness consequences between strategies, examine trans- and within-generational plasticity, and evaluate how climate change may shift the balance between migrating and staying.</p>
-            <ul class="pills"><li>Asian house martin</li><li>Partial migration</li><li>Genomics</li><li>Thyroid hormones</li></ul>
             <p class="meta"><strong>Collaborators:</strong> Chih-Ming Hung, Christoph Meier, Martins Briedis, Pei-Jen Lee Shaner<br><strong>Key paper:</strong> Yang et al. 2025, <i>Journal of Animal Ecology</i></p>
           </div>
         </article>
 
-        <article class="research-item" id="life-histories">
-          <div class="big-num">02</div>
-          <div>
+        <article class="research-item ruled split" id="life-histories">
+          <div class="stay">
+            <div class="big-num">2</div>
             <h2>Thyroid hormones and life histories</h2>
+            <ul class="pills"><li>Phylogenetic comparative methods</li><li>Common tern</li><li>Pace of life</li></ul>
+          </div>
+          <div class="text">
             <p>Funded by the Academy of Finland (2020–2023), this project asks how thyroid hormones (THs) relate to life-history strategies across vertebrates. The inter-specific part uses phylogenetic comparative methods on published circulating TH data. The intra-specific part uses a long-term monitored population of common terns (<i>Sterna hirundo</i>) at Banter See, Wilhelmshaven, Germany.</p>
             <p>Sub-topics include variation in adult THs, the development of THs along the altricial–precocial spectrum, and links between THs and reproduction. Hormone analyses are complete, and results are on the way.</p>
-            <ul class="pills"><li>Phylogenetic comparative methods</li><li>Common tern</li><li>Pace of life</li></ul>
             <p class="meta"><strong>Collaborators:</strong> Suvi Ruuskanen, Sandra Bouwhuis, Oscar Vedder, Shinichi Nakagawa and others</p>
           </div>
         </article>
 
-        <article class="research-item" id="maternal-hormones">
-          <div class="big-num">03</div>
-          <div>
+        <article class="research-item ruled split" id="maternal-hormones">
+          <div class="stay">
+            <div class="big-num">3</div>
             <h2>Maternal hormone-induced developmental and phenotypic plasticity</h2>
-            <p>Mothers transfer hormones to their offspring through the placenta or the egg yolk, and these hormones can shape offspring phenotype. Yet results across studies are inconsistent, suggesting other factors modulate these effects. Open questions include the adaptive significance of maternal hormones, potential mother–embryo conflict, and the mechanisms of transfer.</p>
             <ul class="pills"><li>Maternal effects</li><li>Yolk hormones</li><li>Concepts &amp; reviews</li></ul>
+          </div>
+          <div class="text">
+            <p>Mothers transfer hormones to their offspring through the placenta or the egg yolk, and these hormones can shape offspring phenotype. Yet results across studies are inconsistent, suggesting other factors modulate these effects. Open questions include the adaptive significance of maternal hormones, potential mother–embryo conflict, and the mechanisms of transfer.</p>
             <p class="meta"><strong>Collaborators:</strong> Ton Groothuis, Suvi Ruuskanen<br><strong>Key papers:</strong> Groothuis et al. 2020, <i>Curr. Opin. Behav. Sci.</i>; Groothuis et al. 2019, <i>Phil. Trans. R. Soc. B</i>; Ruuskanen &amp; Hsu 2018, <i>Physiol. Biochem. Zool.</i></p>
           </div>
         </article>
 
-        <article class="research-item" id="context">
-          <div class="big-num">04</div>
-          <div>
+        <article class="research-item ruled split" id="context">
+          <div class="stay">
+            <div class="big-num">4</div>
             <h2>Context-dependent effects of maternal yolk hormones</h2>
-            <p>Do the effects of maternal testosterone and thyroid hormones depend on the environment offspring grow up in? We test the role of food availability in rock pigeons, using natural differences in yolk androgens between eggs; the role of temperature, by combining yolk TH injections with nest-box heating or cooling in pied flycatchers and other passerines; and interactions among egg components, using 2 × 2 factorial designs in rock pigeons.</p>
             <ul class="pills"><li>Rock pigeon</li><li>Pied flycatcher</li><li>Temperature</li><li>Experiments</li></ul>
+          </div>
+          <div class="text">
+            <p>Do the effects of maternal testosterone and thyroid hormones depend on the environment offspring grow up in? We test the role of food availability in rock pigeons, using natural differences in yolk androgens between eggs; the role of temperature, by combining yolk TH injections with nest-box heating or cooling in pied flycatchers and other passerines; and interactions among egg components, using 2 × 2 factorial designs in rock pigeons.</p>
             <p class="meta"><strong>Collaborators:</strong> Ton Groothuis, Suvi Ruuskanen, Tom Sarraude, Antoine Stier<br><strong>Key papers:</strong> Hsu et al. 2020, <i>Scientific Reports</i>; Sarraude et al. 2020; Hsu et al. 2016, <i>Ecology and Evolution</i></p>
           </div>
         </article>
 
-        <article class="research-item" id="determinants">
-          <div class="big-num">05</div>
-          <div>
+        <article class="research-item ruled split" id="determinants">
+          <div class="stay">
+            <div class="big-num">5</div>
             <h2>Ecological and physiological determinants of variation in maternal yolk hormones</h2>
-            <p>Within species, we use experiments and mixed-effects models in captive and wild systems to find what drives yolk hormone deposition, for example between- and within-individual variation in yolk THs of wild great tits. Across species, we use Bayesian phylogenetic mixed models to test whether life histories and yolk mass explain how much TH birds deposit in their eggs.</p>
             <ul class="pills"><li>Great tit</li><li>Bayesian phylogenetic models</li><li>Individual variation</li></ul>
+            <figure class="portrait"><img src="assets/img/photos/skansen-stockholm-2018.jpg" alt="A great tit on a mossy trunk" loading="lazy"><figcaption>Skansen, Stockholm, 2018</figcaption></figure>
+          </div>
+          <div class="text">
+            <p>Within species, we use experiments and mixed-effects models in captive and wild systems to find what drives yolk hormone deposition, for example between- and within-individual variation in yolk THs of wild great tits. Across species, we use Bayesian phylogenetic mixed models to test whether life histories and yolk mass explain how much TH birds deposit in their eggs.</p>
             <p class="meta"><strong>Collaborators:</strong> Suvi Ruuskanen, Ton Groothuis, Tom Sarraude<br><strong>Key papers:</strong> Hsu et al. 2022, <i>Journal of Animal Ecology</i>; Hsu et al. 2019, <i>The American Naturalist</i></p>
           </div>
         </article>
 
-        <article class="research-item" id="early-life">
-          <div class="big-num">06</div>
-          <div>
+        <article class="research-item ruled split" id="early-life">
+          <div class="stay">
+            <div class="big-num">6</div>
             <h2>Lingering early-life effects on later life: an unshakable past?</h2>
-            <p>Conditions before and after birth, whether parental, internal or external, can carry over to affect morphology, physiology, behaviour and survival much later in life. Framed by the silver-spoon and match–mismatch hypotheses, this work accompanies our maternal hormone experiments by following individuals into adulthood.</p>
             <ul class="pills"><li>Silver spoon</li><li>Match–mismatch</li><li>Carry-over effects</li></ul>
+            <figure class="portrait"><img src="assets/img/photos/ruissalo-2018.jpg" alt="Newly hatched nestlings and two eggs in a nest" loading="lazy"><figcaption>Ruissalo, 2018</figcaption></figure>
+          </div>
+          <div class="text">
+            <p>Conditions before and after birth, whether parental, internal or external, can carry over to affect morphology, physiology, behaviour and survival much later in life. Framed by the silver-spoon and match–mismatch hypotheses, this work accompanies our maternal hormone experiments by following individuals into adulthood.</p>
             <p class="meta"><strong>Collaborators:</strong> Ton Groothuis, Suvi Ruuskanen, Antoine Stier<br><strong>Key papers:</strong> Hsu, Dijkstra &amp; Groothuis 2017, <i>Journal of Avian Biology</i>; Hsu et al. 2016, <i>Animal Behaviour</i></p>
           </div>
         </article>
-      </div>
-    </section>
-
-    <section class="section alt">
-      <div class="container">
-        <div class="band">
-          <div class="wide" role="img" aria-label="Pine forest with a nest box" style="background-image:url('assets/img/photos/banner-research.jpg')"></div>
-          <figure class="print"><img src="assets/img/photos/ruissalo-2018.jpg" alt="" loading="lazy"><figcaption>Ruissalo, 2018</figcaption></figure>
-        </div>
       </div>
     </section>
   </main>

@@ -15,9 +15,7 @@
   <meta property="og:site_name" content="Bin-Yan Hsu Lab">
   <meta name="author" content="Bin-Yan Hsu">
   <link rel="canonical" href="https://binyannhsu.github.io/publications.html">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+  <link rel="preload" href="assets/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -25,7 +23,7 @@
   <header class="site-header">
     <div class="container">
       <a class="brand" href="index.html">
-        <img src="assets/img/logo.png" alt="" width="40" height="40">
+        <img src="assets/img/logo.png" alt="" width="60" height="60">
         <span class="brand-text"><strong>Avian Eco-Evo Physiology Lab</strong><span>Bin-Yan Hsu · Tunghai University</span></span>
       </a>
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
@@ -44,24 +42,26 @@
   </header>
 
   <main id="main">
-    <section class="page-hero">
+    <section class="band-dark">
       <div class="container">
-        <span class="eyebrow">Publications</span>
         <h1>Papers &amp; presentations</h1>
-        <p>Thirty-three peer-reviewed journal articles, newest first, followed by selected conference presentations.</p>
+        <div class="intro">
+          <p>Thirty-three peer-reviewed journal articles, newest first, followed by selected conference presentations.</p>
+        </div>
       </div>
     </section>
+    <figure class="photo" style="--focus:78% 55%">
+      <img src="assets/img/photos/banner-publications.jpg" alt="A lynx in snow" width="2000" height="1087" fetchpriority="high">
+    </figure>
 
     <section class="section">
       <div class="container">
-        <div class="band" style="margin-bottom:5rem">
-          <div class="wide" role="img" aria-label="A lynx in snow" style="background-image:url('assets/img/photos/banner-publications.jpg')"></div>
-          <figure class="print"><img src="assets/img/photos/skansen-stockholm-2018.jpg" alt="" loading="lazy"><figcaption>Skansen, Stockholm, 2018</figcaption></figure>
-        </div>
         <div class="pub-toolbar">
           <input id="pub-search" type="search" placeholder="Search by title, author, journal or species…" aria-label="Search publications">
-          <span class="pub-count" id="pub-count"></span>
+          <span class="pub-count" id="pub-count" role="status"></span>
         </div>
+        <p class="pub-empty" id="pub-empty" hidden>No papers match that search. Try a species, a journal or a co-author's surname.</p>
+        <section class="pub-group ruled split">
         <h2 class="pub-year">2026</h2>
         <ol class="pubs">
           <li class="pub">
@@ -109,6 +109,8 @@
             </div>
           </li>
         </ol>
+        </section>
+        <section class="pub-group ruled split">
         <h2 class="pub-year">2025</h2>
         <ol class="pubs">
           <li class="pub">
@@ -137,6 +139,8 @@
             </div>
           </li>
         </ol>
+        </section>
+        <section class="pub-group ruled split">
         <h2 class="pub-year">2023</h2>
         <ol class="pubs">
           <li class="pub">
@@ -158,6 +162,8 @@
             </div>
           </li>
         </ol>
+        </section>
+        <section class="pub-group ruled split">
         <h2 class="pub-year">2022</h2>
         <ol class="pubs">
           <li class="pub">
@@ -188,6 +194,8 @@
             </div>
           </li>
         </ol>
+        </section>
+        <section class="pub-group ruled split">
         <h2 class="pub-year">2021</h2>
         <ol class="pubs">
           <li class="pub">
@@ -209,6 +217,8 @@
             </div>
           </li>
         </ol>
+        </section>
+        <section class="pub-group ruled split">
         <h2 class="pub-year">2020</h2>
         <ol class="pubs">
           <li class="pub">
@@ -274,6 +284,8 @@
             </div>
           </li>
         </ol>
+        </section>
+        <section class="pub-group ruled split">
         <h2 class="pub-year">2019</h2>
         <ol class="pubs">
           <li class="pub">
@@ -320,6 +332,8 @@
             </div>
           </li>
         </ol>
+        </section>
+        <section class="pub-group ruled split">
         <h2 class="pub-year">2018</h2>
         <ol class="pubs">
           <li class="pub">
@@ -340,6 +354,8 @@
             </div>
           </li>
         </ol>
+        </section>
+        <section class="pub-group ruled split">
         <h2 class="pub-year">2017</h2>
         <ol class="pubs">
           <li class="pub">
@@ -360,6 +376,8 @@
             </div>
           </li>
         </ol>
+        </section>
+        <section class="pub-group ruled split">
         <h2 class="pub-year">2016</h2>
         <ol class="pubs">
           <li class="pub">
@@ -380,14 +398,14 @@
             </div>
           </li>
         </ol>
+        </section>
       </div>
     </section>
 
-    <section class="section alt" id="talks">
+    <section class="section" id="talks">
       <div class="container">
-        <div class="section-head">
-          <div><span class="kicker">Conferences</span><h2>Presentations</h2></div>
-        </div>
+        <div class="ruled split">
+        <h2 class="stay">Presentations</h2>
         <ul class="talks">
           <li><span class="y">2025</span><div>Maternal thyroid hormones and transgenerational plasticity in response to temperature variability. Invited keynote speaker at the Society of Experimental Biology (SEB) Annual Conference 2025, Antwerp, Belgium</div></li>
           <li><span class="y">2024</span><div>Hormone- and temperature-induced developmental plasticity in wild passerines.  Invited talk at the 35th Congress of Animal Behavior and Ecology (CABE 2024), Taipei, Taiwan</div></li>
@@ -408,6 +426,7 @@
           <li><span class="y">2013</span><div>Solving a paradox: context-dependent effects of maternal testosterone in the Rock Pigeons (<i>Columba livia</i>). Oral presentation at Behaviour 2013, Newcastle upon Tyne, England, UK</div></li>
           <li><span class="y">2012</span><div>Solving a paradox: context-dependent effects of maternal testosterone in the rock pigeons (<i>Columba livia</i>). Poster presentation at the NVG annual meeting, Soesterberg, The Netherlands</div></li>
         </ul>
+        </div>
         <div class="logos">
           <p class="logos-label">Meetings</p>
           <img src="assets/img/logos/isae-2022.jpg" alt="ISAE 2022">
