@@ -17,6 +17,7 @@
     var items = Array.prototype.slice.call(document.querySelectorAll('.pub'));
     var headings = Array.prototype.slice.call(document.querySelectorAll('.pub-year'));
     var count = document.getElementById('pub-count');
+    var empty = document.getElementById('pub-empty');
     var update = function () {
       var q = search.value.trim().toLowerCase();
       var shown = 0;
@@ -28,9 +29,9 @@
       headings.forEach(function (h) {
         var list = h.nextElementSibling;
         var any = list && list.querySelector('.pub:not([hidden])');
-        h.hidden = !any;
-        if (list) list.hidden = !any;
+        h.parentNode.hidden = !any;
       });
+      if (empty) empty.hidden = shown > 0;
       if (count) count.textContent = shown + ' of ' + items.length + ' papers';
     };
     search.addEventListener('input', update);
